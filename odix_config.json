@@ -1,0 +1,29 @@
+{
+  "latestVersion": 1,
+  "forceUpdate": false,
+  "updateUrl": "",
+  "updateMessage": {
+    "ar": "تحديث جديد لتطبيق odix متوفر الآن مع تحسينات ومميزات جديدة!",
+    "fr": "Une nouvelle mise à jour de odix est disponible !",
+    "en": "A new update for odix is now available!"
+  },
+  "ads": [
+    {
+      "id": "ad_1",
+      "target": "all",
+      "titleAr": "أعلن عن محلك أو خدماتك هنا",
+      "titleFr": "Faites votre publicité ici",
+      "titleEn": "Advertise your business here",
+      "subtitleAr": "وصل لآلاف أصحاب السيارات، الموطورات والتروتينيت يومياً عبر تطبيق odix.",
+      "subtitleFr": "Touchez des milliers de conducteurs chaque jour sur odix.",
+      "subtitleEn": "Reach thousands of drivers every day on odix.",
+      "ctaAr": "تواصل عبر واتساب",
+      "ctaFr": "Contacter sur WhatsApp",
+      "ctaEn": "Contact on WhatsApp",
+      "imageUrl": "",
+      "actionUrl": "https://wa.me/212615222829",
+      "badge": "إعلان",
+      "expiresAt": "2027-12-31"
+    }
+  ]
+}
