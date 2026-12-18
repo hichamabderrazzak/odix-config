@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>odix – Privacy Policy | سياسة الخصوصية</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --header: #0f172a;
+      --accent: #f59e0b;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --link: #0284c7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding-bottom: 48px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #fff;
+      padding: 28px 16px 34px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .brand {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+    }
+
+    .brand span { color: var(--accent); }
+
+    .subtitle {
+      color: #cbd5e1;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .lang-bar {
+      display: inline-flex;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover { background: rgba(255, 255, 255, 0.12); }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -18px auto 0;
+      padding: 0 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      border: 1px solid var(--border);
+    }
+
+    .meta {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: var(--header);
+    }
+
+    .intro {
+      color: var(--muted);
+      margin-bottom: 22px;
+      font-size: 15px;
+    }
+
+    h2 {
+      font-size: 17px;
+      color: var(--header);
+      margin: 22px 0 8px;
+      padding-inline-start: 10px;
+      border-inline-start: 4px solid var(--accent);
+    }
+
+    p { margin-bottom: 10px; font-size: 15px; }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-bottom: 12px;
+    }
+
+    li { margin-bottom: 6px; font-size: 14.5px; }
+
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .contact-box {
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+
+    @media (max-width: 520px) {
+      .card { padding: 20px 16px; }
+      h1 { font-size: 21px; }
+      .lang-btn { padding: 7px 12px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">od<span>ix</span></div>
+    <div class="subtitle" id="header-sub">Smart Garage & Vehicle Maintenance Manager</div>
+    <div class="lang-bar" role="tablist" aria-label="Language switcher">
+      <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
+      <button class="lang-btn" id="btn-fr" onclick="setLang('fr')">Français</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+
+      <!-- ==================== العربية ==================== -->
+      <section id="sec-ar" class="lang-section">
+        <span class="meta">تاريخ السريان: 18 ديسمبر 2026</span>
+        <h1>سياسة الخصوصية لتطبيق odix</h1>
+        <p class="intro">
+          يحترم تطبيق <strong>odix</strong> (المعرّف الحزمي: <code>com.abdo.odix</code>) خصوصيتك ويلتزم بحماية بياناتك. توضح هذه السياسة كيفية التعامل مع المعلومات عند استخدامك للتطبيق.
+        </p>
+
+        <h2>1. البيانات المخزنة محلياً على جهازك</h2>
+        <p>
+          يعمل تطبيق <strong>odix</strong> بنظام محلي بالأساس (Offline-First). جميع البيانات التي تدخلها — بما في ذلك معلومات المركبات، سجلات الصيانة، تعبئات الوقود، الشحنات الكهربائية، تواريخ الوثائق، جهات الاتصال المهنية، والصور التي تلتقطها أو ترفقها (صور المركبات، الفواتير، أو الوثائق) — تُخزَّن <strong>محلياً داخل جهازك فقط</strong> ولا يتم رفعها إلى أي خادم خاص بنا.
+        </p>
+
+        <h2>2. النسخ الاحتياطي الاختياري عبر Google Drive</h2>
+        <p>يوفر التطبيق ميزة اختيارية للنسخ الاحتياطي والاسترجاع عبر حسابك الشخصي في <strong>Google Drive</strong>. عند تفعيلك لهذه الميزة:</p>
+        <ul>
+          <li>يستخدم التطبيق تسجيل الدخول بحساب Google (<code>Google Sign-In</code>) وصلاحية المجلد الخاص بالتطبيق فقط (<code>drive.appdata</code>).</li>
+          <li>لا يمكن للتطبيق قراءة أو تعديل أو الوصول إلى أي ملفات أو مجلدات أخرى في حسابك على Google Drive.</li>
+          <li>تُحفظ نسخة قاعدة البيانات وصور وثائقك في مساحة التخزين الخاصة بحسابك الشخصي فقط، ويمكنك فصل الحساب أو حذف بيانات التطبيق من إعدادات حسابك في Google في أي وقت.</li>
+        </ul>
+
+        <h2>3. الصلاحيات المستخدمة والغرض منها</h2>
+        <ul>
+          <li><strong>الموقع الجغرافي (GPS):</strong> يُستخدم حصراً على جهازك (بدون إنترنت) فقط عندما تقوم بتشغيل «عداد السكوتر GPS» لحساب السرعة والمسافة المقطوعة. لا يقوم التطبيق بتتبع موقعك في الخلفية ولا يرسل إحداثياتك إلى أي جهة خارجية.</li>
+          <li><strong>الكاميرا ومعرض الصور:</strong> تُستخدم فقط عند رغبتك في إرفاق صورة لمركبتك أو فاتورة صيانة أو وثيقة قانونية.</li>
+          <li><strong>الإشعارات:</strong> تُستخدم لإرسال تنبيهات محلية على جهازك حول قرب انتهاء صلاحية الوثائق، مواعيد الصيانة، والتقارير الشهرية.</li>
+          <li><strong>الإنترنت وحالة الشبكة:</strong> تُستخدم فقط لعرض الإعلانات، وتنفيذ النسخ الاحتياطي إلى Google Drive (عند تفعيله)، والتحقق من توفر تحديثات جديدة للتطبيق.</li>
+        </ul>
+
+        <h2>4. الإعلانات وخدمات الأطراف الثالثة</h2>
+        <p>
+          لعرض التطبيق مجاناً، يستخدم <strong>odix</strong> شبكات إعلانية خارجية (مثل <strong>Unity Ads</strong> و<strong>Start.io</strong>) وخدمات Google (عند تفعيل النسخ الاحتياطي). قد تقوم هذه الخدمات بجمع معرّف الإعلانات (<code>Advertising ID</code>) وبعض المعلومات التقنية غير الشخصية عن الجهاز لتقديم الإعلانات وقياس أدائها وفقاً لسياسات الخصوصية الخاصة بها:
+        </p>
+        <ul>
+          <li>Unity Ads: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li>Start.io: <a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener noreferrer">https://www.start.io/policy/privacy-policy/</a></li>
+          <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+
+        <h2>5. خصوصية الأطفال</h2>
+        <p>
+          تطبيق <strong>odix</strong> موجّه للجمهور العام من مالكي المركبات، وليس موجّهاً للأطفال دون سن 13 عاماً، ولا يجمع عن قصد أي بيانات شخصية من الأطفال.
+        </p>
+
+        <h2>6. التحكم في بياناتك وحذفها</h2>
+        <ul>
+          <li>يمكنك تعديل أو حذف أي مركبة أو وثيقة أو صورة أو سجل مباشرة من داخل التطبيق في أي وقت.</li>
+          <li>يؤدي إلغاء تثبيت التطبيق إلى حذف جميع البيانات المخزنة محلياً على جهازك.</li>
+          <li>لحذف النسخة الاحتياطية السحابية (في حال تفعيل Google Drive)، يمكنك إزالة وصول تطبيق <strong>odix</strong> وحذف بياناته المخفية من إعدادات Google Drive في حسابك.</li>
+        </ul>
+
+        <h2>7. التعديلات على سياسة الخصوصية</h2>
+        <p>قد نقوم بتحديث هذه السياسة من حين لآخر، وسيتم نشر أي تحديث مع تعديل «تاريخ السريان» أعلاه.</p>
+
+        <h2>8. التواصل معنا</h2>
+        <p>لأي استفسار حول الخصوصية أو بياناتك، يمكنك التواصل معنا عبر البريد الإلكتروني:</p>
+        <div class="contact-box"><a class="email-link" href="#"></a></div>
+      </section>
+
+      <!-- ==================== Français ==================== -->
+      <section id="sec-fr" class="lang-section">
+        <span class="meta">Date d'entrée en vigueur : 18 décembre 2026</span>
+        <h1>Politique de Confidentialité – odix</h1>
+        <p class="intro">
+          L'application <strong>odix</strong> (<code>com.abdo.odix</code>) respecte votre vie privée et s'engage à protéger vos données. Cette politique explique comment les informations sont traitées lorsque vous utilisez l'application.
+        </p>
+
+        <h2>1. Données stockées localement sur votre appareil</h2>
+        <p>
+          <strong>odix</strong> fonctionne principalement hors-ligne (Offline-First). Toutes les informations que vous saisissez — véhicules, entretiens, pleins de carburant, charges de batterie, documents, contacts professionnels ainsi que vos photos (véhicules, factures, documents) — sont stockées <strong>uniquement en local sur votre appareil</strong>. Nous ne collectons ni ne stockons vos données sur nos propres serveurs.
+        </p>
+
+        <h2>2. Sauvegarde facultative sur Google Drive</h2>
+        <p>Vous pouvez choisir de connecter votre compte Google pour sauvegarder et restaurer vos données :</p>
+        <ul>
+          <li>L'application utilise <strong>Google Sign-In</strong> avec l'autorisation restreinte <code>drive.appdata</code>.</li>
+          <li><strong>odix</strong> accède uniquement à son propre dossier caché dans votre Google Drive personnel et ne peut ni voir ni modifier vos autres fichiers Drive.</li>
+          <li>Vous pouvez déconnecter votre compte à tout moment depuis l'application ou supprimer les données sauvegardées depuis les paramètres de votre Google Drive.</li>
+        </ul>
+
+        <h2>3. Autorisations utilisées</h2>
+        <ul>
+          <li><strong>Localisation (GPS) :</strong> Utilisée localement et hors-ligne uniquement lorsque vous démarrez volontairement le « Cockpit GPS » pour calculer votre vitesse et la distance parcourue. Aucune donnée de localisation n'est transmise à des serveurs externes.</li>
+          <li><strong>Appareil photo / Galerie :</strong> Utilisés uniquement lorsque vous choisissez d'ajouter une photo de véhicule, de facture ou de document.</li>
+          <li><strong>Notifications :</strong> Utilisées pour générer des rappels locaux sur votre téléphone (expiration de documents, entretien et bilans mensuels).</li>
+          <li><strong>Internet et état du réseau :</strong> Utilisés uniquement pour afficher des publicités, effectuer la sauvegarde Google Drive (si activée) et vérifier les mises à jour de l'application.</li>
+        </ul>
+
+        <h2>4. Publicité et services tiers</h2>
+        <p>
+          Pour rester gratuite, l'application intègre des régies publicitaires tierces (<strong>Unity Ads</strong> et <strong>Start.io</strong>) ainsi que les services Google (pour la sauvegarde facultative). Ces partenaires peuvent collecter l'identifiant publicitaire (<code>Advertising ID</code>) et des données techniques de l'appareil conformément à leurs propres politiques :
+        </p>
+        <ul>
+          <li>Unity Ads : <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li>Start.io : <a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener noreferrer">https://www.start.io/policy/privacy-policy/</a></li>
+          <li>Google : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+
+        <h2>5. Confidentialité des enfants</h2>
+        <p>
+          <strong>odix</strong> s'adresse à un public général (conducteurs et propriétaires de véhicules) et ne cible pas les enfants de moins de 13 ans.
+        </p>
+
+        <h2>6. Gestion et suppression de vos données</h2>
+        <ul>
+          <li>Vous pouvez modifier ou supprimer vos véhicules, documents et photos directement dans l'application.</li>
+          <li>La désinstallation de l'application supprime définitivement toutes les données locales.</li>
+          <li>Les sauvegardes Google Drive peuvent être supprimées à tout moment depuis les paramètres d'applications de votre Google Drive.</li>
+        </ul>
+
+        <h2>7. Modifications</h2>
+        <p>Cette politique peut être mise à jour périodiquement. Toute modification sera reflétée par la date d'entrée en vigueur ci-dessus.</p>
+
+        <h2>8. Contact</h2>
+        <p>Pour toute question concernant cette politique de confidentialité, contactez-nous à :</p>
+        <div class="contact-box"><a class="email-link" href="#"></a></div>
+      </section>
+
+      <!-- ==================== English ==================== -->
+      <section id="sec-en" class="lang-section">
+        <span class="meta">Effective Date: December 18, 2026</span>
+        <h1>Privacy Policy – odix</h1>
+        <p class="intro">
+          <strong>odix</strong> (<code>com.abdo.odix</code>) respects your privacy and is committed to protecting your data. This Privacy Policy explains how information is handled when you use the app.
+        </p>
+
+        <h2>1. Data Stored Locally on Your Device</h2>
+        <p>
+          <strong>odix</strong> is designed as an offline-first application. All data you enter—including vehicle details, maintenance logs, fuel refills, battery charging logs, document expiry dates, mechanic contacts, and photos (vehicles, receipts, or documents)—is stored <strong>locally on your device</strong>. We do not operate personal servers to collect or view your garage data.
+        </p>
+
+        <h2>2. Optional Google Drive Backup</h2>
+        <p>You may optionally sign in with Google to back up and restore your data to your own personal <strong>Google Drive</strong>:</p>
+        <ul>
+          <li>The app uses <strong>Google Sign-In</strong> with the restricted <code>drive.appdata</code> scope only.</li>
+          <li><strong>odix</strong> can only access its own private app-data folder and cannot view, read, or modify any other files in your Google Drive.</li>
+          <li>You can disconnect your Google account at any time inside the app or delete the hidden app backup data from your Google Drive settings.</li>
+        </ul>
+
+        <h2>3. App Permissions</h2>
+        <ul>
+          <li><strong>Location (GPS):</strong> Used strictly on-device (offline) only when you actively launch the Scooter GPS Cockpit to measure live speed and trip distance. Location coordinates are never sent to external servers or tracked in the background without your action.</li>
+          <li><strong>Camera & Photo Gallery:</strong> Used only when you choose to attach a photo of a vehicle, receipt, or document.</li>
+          <li><strong>Notifications:</strong> Used to deliver local reminders for expiring documents, maintenance intervals, and monthly summaries.</li>
+          <li><strong>Internet & Network State:</strong> Used only to serve ads, perform optional Google Drive backups, and check for app updates.</li>
+        </ul>
+
+        <h2>4. Advertising & Third-Party Services</h2>
+        <p>
+          To keep <strong>odix</strong> free, the app integrates third-party advertising SDKs (<strong>Unity Ads</strong> and <strong>Start.io</strong>) and Google services (for optional Drive backup). These providers may collect your device's Advertising ID (<code>AD_ID</code>), IP address, and non-personal technical device data in accordance with their own privacy policies:
+        </p>
+        <ul>
+          <li>Unity Ads : <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+          <li>Start.io : <a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener noreferrer">https://www.start.io/policy/privacy-policy/</a></li>
+          <li>Google : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          <strong>odix</strong> is intended for a general audience of vehicle owners and is not directed to children under the age of 13. We do not knowingly collect personal data from children.
+        </p>
+
+        <h2>6. Data Control & Deletion</h2>
+        <ul>
+          <li>You can edit or permanently delete any vehicle, log, document, or photo directly within the app.</li>
+          <li>Uninstalling the app removes all locally stored data from your device.</li>
+          <li>Optional Google Drive backups can be deleted at any time via your Google Drive <em>Manage Apps</em> settings.</li>
+        </ul>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Updates will be reflected by the Effective Date shown at the top of this page.</p>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+        <div class="contact-box"><a class="email-link" href="#"></a></div>
+      </section>
+
+    </div>
+
+    <footer>© 2026 odix • All rights reserved</footer>
+  </main>
+
+  <script>
+    const SUPPORT_EMAIL = 'hichamabdrrazzak@gmail.com';
+
+    document.querySelectorAll('.email-link').forEach((el) => {
+      el.textContent = SUPPORT_EMAIL;
+      el.href = 'mailto:' + SUPPORT_EMAIL;
+    });
+
+    const subtitles = {
+      ar: 'المرآب الشخصي الذكي لصيانة المركبات والوقود',
+      fr: 'Votre garage intelligent pour auto, moto et trottinette',
+      en: 'Smart Garage & Vehicle Maintenance Manager'
+    };
+
+    function setLang(lang) {
+      if (!['ar', 'fr', 'en'].includes(lang)) lang = 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('header-sub').textContent = subtitles[lang];
+
+      ['ar', 'fr', 'en'].forEach((code) => {
+        document.getElementById('sec-' + code).classList.toggle('active', code === lang);
+        document.getElementById('btn-' + code).classList.toggle('active', code === lang);
+      });
+    }
+
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    const browserLang = (navigator.language || 'ar').slice(0, 2).toLowerCase();
+    setLang(['ar', 'fr', 'en'].includes(urlLang) ? urlLang : (['ar', 'fr', 'en'].includes(browserLang) ? browserLang : 'en'));
+  </script>
+</body>
+</html>
